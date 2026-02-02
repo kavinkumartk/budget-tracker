@@ -10,7 +10,6 @@ A simple Budget Tracker web app to manage personal finances by recording income 
 - Persistent storage using localStorage
 - Color-coded transactions (Green: Income, Red: Expense)
 - Filter transactions (All / Income / Expense)
-- Pie chart visualization of income vs expense
 
 ## 🛠 Technologies Used
 - HTML
