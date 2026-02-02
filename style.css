@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form input, .form select, .form button {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+.filter select {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.totals p {
+    font-weight: bold;
+}
+
+#transactions {
+    list-style: none;
+    padding: 0;
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 4px;
+}
+
+.income {
+    background-color: #d4f8d4;
+    color: green;
+}
+
+.expense {
+    background-color: #f8d4d4;
+    color: red;
+}
+
+.delete {
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+}
